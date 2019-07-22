@@ -75,9 +75,11 @@ Profiles of Key Players
 **Browse Similar Reports by IMARC:**
 
 **Acetic Acid Research Report and Forecast:**
+
 [https://www.imarcgroup.com/global-acetic-acid-market](https://www.imarcgroup.com/global-acetic-acid-market)
 
 **Methanol Market Research Report and Forecast:**
+
 [https://www.imarcgroup.com/global-methanol-market](https://www.imarcgroup.com/global-methanol-market)
 
  
